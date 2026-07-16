@@ -27,3 +27,4 @@ def verify_token(token: str) -> str | None:
         return username
     except JWTError:
         return None
+
